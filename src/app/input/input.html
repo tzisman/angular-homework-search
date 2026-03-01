@@ -1,0 +1,8 @@
+<div class="search-container">
+  <input #searchInput
+         class="search-input" 
+         type="search" 
+         [(ngModel)]="value" 
+         autocomplete="off" 
+         [title]="'הקשת ' + searchInput.value.length + ' תווים'">
+</div>
